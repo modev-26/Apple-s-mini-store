@@ -1,0 +1,52 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f5f7; color: #16181d; }
+header { text-align: center; padding: 40px 16px 24px; background: #101114; color: #fff; }
+h1 { font-size: clamp(1.8rem, 6vw, 3rem); }
+.logo { width: 64px; height: 64px; margin-bottom: 8px; }
+h1 { font-family: Poppins, system-ui, sans-serif; font-weight: 800; letter-spacing: -.5px; line-height: 1.5; }
+h1 span { display: inline-block; }
+.marque { background: linear-gradient(90deg, #5ac8fa, #b06cff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mini { font-family: Pacifico, cursive; font-weight: 400; color: #ff7ab6; transform: rotate(-7deg); padding: 0 4px; }
+.store { text-transform: uppercase; letter-spacing: 3px; }
+header .independant { font-size: .8rem; color: #9ca1ac; }
+header p { margin-top: 8px; color: #c5c8cf; }
+nav { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; overflow-x: auto; padding: 12px 16px; background: #fff; border-bottom: 1px solid #e2e4e9; }
+nav button { flex: none; padding: 8px 16px; border: 1px solid #d3d6dd; border-radius: 99px; background: #fff; cursor: pointer; font: inherit; }
+nav button[aria-pressed="true"] { background: #101114; border-color: #101114; color: #fff; }
+#catalogue { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.carte { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 20px; background: #fff; border-radius: 18px; box-shadow: 0 2px 12px rgb(0 0 0 / 6%); text-align: center; }
+.carte[hidden] { display: none; }
+/* Illustration générique : remplaçable par vos propres photos */
+.telephone { position: relative; width: 90px; height: 180px; border-radius: 18px; border: 3px solid rgb(0 0 0 / 18%); transition: background-color .25s; }
+.telephone.photo { width: 100%; border: 0; border-radius: 12px; background: #fff center / contain no-repeat; }
+.telephone.photo::after { display: none; }
+.telephone::after { content: ""; position: absolute; top: 12px; left: 12px; width: 18px; height: 18px; border-radius: 50%; background: #222; border: 3px solid #888; }
+h2 { font-size: 1.15rem; }
+.prix { font-weight: 600; color: #0a63c9; }
+.couleurs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.pastille { width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgb(0 0 0 / 25%); cursor: pointer; }
+.pastille[aria-pressed="true"] { outline: 3px solid #0a63c9; outline-offset: 2px; }
+.nom-couleur { font-size: .9rem; color: #60646e; min-height: 1.3em; }
+.bouton, .commander, .secondaire { display: block; width: 100%; padding: 12px; border: 0; border-radius: 10px; font: inherit; font-weight: 600; cursor: pointer; text-align: center; text-decoration: none; }
+.commander { margin-top: auto; background: #0a63c9; color: #fff; }
+.commander:disabled { background: #d9dce2; color: #60646e; cursor: not-allowed; }
+.bouton { background: #12803c; color: #fff; }
+.bouton[hidden] { display: none; }
+.secondaire { background: #e9ebef; color: #16181d; flex: none; }
+.quantite { display: flex; align-items: center; gap: 12px; }
+.quantite button { width: 34px; height: 34px; border: 1px solid #d3d6dd; border-radius: 50%; background: #fff; font-size: 1.2rem; cursor: pointer; }
+.quantite output { min-width: 2ch; font-weight: 700; }
+form { display: flex; flex-direction: column; gap: 10px; width: 100%; text-align: left; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .88rem; font-weight: 600; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #c9ccd4; border-radius: 8px; font: inherit; font-size: 1rem; }
+.mention { font-size: .78rem; color: #60646e; text-align: center; }
+dialog { margin: auto; width: min(380px, calc(100% - 24px)); max-height: 95vh; padding: 20px; border: 0; border-radius: 18px; text-align: center; }
+dialog[open] { display: flex; flex-direction: column; align-items: center; gap: 12px; overflow-y: auto; }
+dialog > * { flex-shrink: 0; }
+dialog::backdrop { background: rgb(0 0 0 / 65%); }
+.alerte { padding: 10px; border-radius: 10px; background: #fff4cf; font-size: .92rem; }
+#qr { width: 200px; height: 200px; flex: none; image-rendering: pixelated; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; width: 100%; text-align: left; font-size: .9rem; }
+dt { color: #60646e; }
+dd { font-weight: 600; text-align: right; overflow-wrap: anywhere; min-width: 0; }
+footer { padding: 24px 16px; text-align: center; font-size: .8rem; color: #60646e; }
